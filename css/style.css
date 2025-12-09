@@ -1,0 +1,297 @@
+/* Note: Standard body and font definitions */
+body {
+	background: #000000;
+	color: #315f52;
+	font-family: 'latoregular';
+	font-size: 14px;
+	margin: 0;
+	padding: 0;
+}
+@font-face {
+	font-family: 'latoregular';
+	src: url('../fonts/lato-regular-webfont.eot');
+	src: url('../fonts/lato-regular-webfont.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/lato-regular-webfont.woff') format('woff'),
+		url('../fonts/lato-regular-webfont.ttf') format('truetype'),
+		url('../fonts/lato-regular-webfont.svg#latoregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'nixie_oneregular';
+	src: url('../fonts/nixieone-regular-webfont.eot');
+	src: url('../fonts/nixieone-regular-webfont.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/nixieone-regular-webfont.woff') format('woff'),
+		url('../fonts/nixieone-regular-webfont.ttf') format('truetype'),
+		url('../fonts/nixieone-regular-webfont.svg#nixie_oneregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+a {
+	outline: none;
+}
+img {
+	border: none;
+}
+p {
+	line-height: 30px;
+	margin: 0;
+}
+p a {
+	color: #315f52;
+}
+p a:hover {
+	color: #451374;
+}
+#header {
+	margin: 0 auto;
+	max-width: 960px;
+}
+#header h1 {
+	font-size: 50px;
+	font-weight: normal;
+	line-height: 50px;
+	margin: 0;
+	padding: 30px 0;
+	text-align: center;
+}
+#header h1 a {
+	color: #e5e5e5;
+	text-decoration: none;
+}
+#header h1 a span {
+	color: #cccccc;
+	display: block;
+	font-family: 'nixie_oneregular';
+	font-size: 26px;
+	text-transform: uppercase;
+}
+#header ul#navigation {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+}
+#header ul#navigation li {
+	display: inline;
+	line-height: 30px;
+	position: relative;
+}
+#header ul#navigation li a {
+	color: #cccccc;
+	font-size: 18px;
+	padding: 0 46px;
+	text-align: center;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#header ul#navigation li a:hover,
+#header ul#navigation li.current ul li a:hover {
+	color: #ff5555;
+}
+#header ul#navigation li.current a {
+	color: #ffffff;
+}
+#header ul#navigation li ul {
+	display: none;
+	left: 0;
+	list-style: none outside none;
+	margin: 0;
+	padding: 11px 0 0;
+	position: absolute;
+	top: 12px;
+}
+#header ul#navigation li:hover ul {
+	display: block;
+}
+#header ul#navigation li ul li {
+	background: #000000;
+	display: block;
+	height: 46px;
+	line-height: 46px;
+}
+#header ul#navigation li ul li a {
+	padding: 0 20px;
+}
+#header ul#navigation li.current ul li a {
+	color: #cccccc;
+}
+#body {
+	background: #ffffff;
+	margin: 1px auto 0;
+	max-width: 880px;
+	min-height: 827px;
+	overflow: hidden;
+	padding: 45px 40px 46px;
+}
+#body > h2 {
+	color: #330000;
+	font-family: 'nixie_oneregular';
+	font-size: 35px;
+	font-weight: normal;
+	line-height: 30px;
+	margin: 0;
+	padding: 0 0 44px;
+}
+/* Note: NEW CONTAINER! I need this to wrap the quiz and the image side-by-side on the index page. */
+#body #top-content {
+	overflow: hidden; /* Clearfix for the floating elements inside */
+	margin-bottom: 30px;
+	
+}
+/* Note: I'm making the welcome message big and noticeable at the top. */
+#body #top-message {
+	float: left;
+	width: 100%;
+	padding-bottom: 15px;
+	margin-bottom: 15px;
+	border-bottom: 2px solid #ccc;
+}
+#body #top-message p {
+	font-family: 'nixie_oneregular';
+	font-size: 30px;
+	color: #330000;
+	text-align: center;
+}
+
+/* Note: I made the figures (ship, Thorfinn) smaller and float them right on the index page for visibility. */
+#body img.figure {
+	display: block;
+	float: right; /* Changed from 'none' for the new layout */
+	margin: 0 0 30px 30px; /* Adjusted margins */
+	width: 45%; /* Smaller percentage for side-by-side */
+	max-width: 350px; /* Smaller max-width */
+	height: auto;
+	border: 5px solid #660000; /* Custom border color */
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+#body div#tagline {
+	float: none;
+	margin: 0 auto;
+	max-width: 510px;
+	text-align: center;
+}
+#body div#tagline h1 {
+	background: url(../images/bg-separator.png) no-repeat center bottom;
+	color: #660000 !important;
+	font-family: 'nixie_oneregular';
+	font-size: 60px;
+	font-weight: normal;
+	line-height: 65px;
+	margin: 0;
+	padding: 0 0 30px;
+	text-align: center;
+	text-transform: uppercase;
+}
+#body div#tagline p {
+	color: #330000 !important;
+	font-family: 'nixie_oneregular';
+	font-size: 30px;
+	line-height: 40px;
+	padding: 10px 0 0;
+	text-align: center;
+}
+/* Note: Style for the mandatory template link on the home page. */
+#template-link a {
+	color: #660000;
+	text-decoration: underline;
+}
+
+/* Note: Styling for the custom 'warrior-box' quiz element. It now floats left. */
+#body div#warrior-box {
+	float: left; /* NEW: Float left to be beside the image */
+	width: 45%; /* Set a width so it doesn't take up the whole line */
+	background-color: #f7f7f7;
+	border: 3px solid #660000;
+	padding: 20px;
+	margin: 0 0 30px 0;
+	max-width: 450px;
+	text-align: center;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#body div#warrior-box h3 {
+	color: #660000;
+	font-family: 'nixie_oneregular';
+	font-size: 28px;
+	margin-top: 0;
+	padding-bottom: 10px;
+}
+#body div#warrior-box p {
+	font-size: 16px;
+	line-height: 25px;
+	margin-bottom: 15px;
+}
+#body div#warrior-box button {
+	background: #330000;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	cursor: pointer;
+	font-size: 16px;
+	margin-top: 10px;
+	border-radius: 5px;
+}
+#body div#warrior-box button:hover {
+	background: #a10000;
+}
+#body div.content {
+	overflow: hidden;
+}
+#body div.content > div {
+	float: left;
+	width: 510px;
+}
+#body div.content h3,
+#body form h3,
+#body ul.blog li h3 {
+	font-family: 'nixie_oneregular';
+	font-size: 23px;
+	font-weight: normal;
+	line-height: 30px;
+	margin: 0;
+	padding: 25px 0 0;
+}
+#body div.content h3:first-child,
+#body div.content div div.section:first-child {
+	padding: 0;
+}
+#body div.content img.figure {
+	margin: 0 38px 46px 0;
+}
+#body div.content div div.section {
+	padding: 55px 0 0;
+	width: 430px;
+}
+#body div.content div div.section span {
+	display: block;
+	line-height: 30px;
+}
+#body div.content div ul {
+	list-style: none;
+	margin: 0;
+	overflow: hidden;
+	padding: 0 0 65px;
+}
+#body div.content div ul li {
+	float: left;
+	margin: 0 0 0 83px;
+	width: 207px;
+}
+#body div.content div ul li:first-child {
+	margin: 0;
+}
+#body div.content div ul li img {
+	display: block;
+	max-width: 100%;
+	width: auto;
+}
+#body div.content div ul li h4 {
+	font-family: 'nixie_oneregular';
+	font-size: 18px;
+	font-weight: normal;
+}
+
+/* Note: I made the footer text white so my name/ID is easy to read against the black background. */
+#footer div p {
+	color: white; 
+}

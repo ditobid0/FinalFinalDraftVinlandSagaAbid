@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Vinland Saga: The Saga of Thorfinn</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+	<div id="header">
+		<h1><a href="index.html">Vinland Saga<span>The Journey to Vinland</span></a></h1>
+		<ul id="navigation">
+			<li class="current">
+				<a href="index.html">Home</a>
+			</li>
+			<li>
+				<a href="about.html">About</a>
+			</li>
+			<li>
+				<a href="classes.html">Characters</a>
+			</li>
+			<li>
+				<a href="contact.html">Contact</a>
+			</li>
+		</ul>
+	</div>
+
+	<div style="text-align: center; padding: 10px; background-color: #f0f0f0; border: 1px solid #660000; margin-bottom: 20px;">
+		<p style="font-weight: bold; margin: 0;">
+			Original Template Used: <a href="https://freewebsitetemplates.com/preview/rehabilitation-yoga/index.html" target="_blank" style="color: #660000; text-decoration: underline;">Rehabilitation Yoga Template (Click to view)</a>
+		</p>
+	</div>
+
+	<div id="body">
+		
+		<div id="top-content">
+			
+			<div id="warrior-box">
+				<h3>The Warrior's Test: Thors' Ideal</h3>
+				<p>
+					Prove your understanding of Thors' ideal by answering two simple questions.
+				</p>
+				<p>
+					Do you have enemies?
+					<select id="enemies">
+						<option value="yes">Yes, I have many enemies</option>
+						<option value="no">No, I have no enemies</option>
+					</select>
+				</p>
+				<p>
+					Where is your sword?
+					<select id="sword">
+						<option value="here">It's here, ready for battle</option>
+						<option value="none">I don't need it</option>
+					</select>
+				</p>
+				<p>
+					<button onclick="checkWarrior()">Test My Ideal</button>
+				</p>
+				<p id="warrior-result">
+					Check result here.
+				</p>
+			</div>
+			
+			<img src="images/thorfinn.jpg" alt="Thorfinn in the snow" class="figure">
+
+		</div>
+
+		<div class="content">
+			<div>
+				<h2>Seeker of Peace: The True Warrior</h2>
+				<p>
+					The story follows Thorfinn, a young Viking consumed by the need for revenge after witnessing the death of his father, Thors. He spends years on the battlefield, only to learn that a true warrior fights for peace, not vengeance. This is the journey to Vinland, a land free from war.
+				</p>
+			</div>
+		</div>
+        
+	</div>
+    
+	<div id="footer">
+		<div>
+			<p>
+				Student ID: **22229043** - Name: **Sultan Abid Sastrokusumo**
+			</p>
+		</div>
+	</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // I'm using an alert() box so the welcome message pops up immediately when the page loads!
+        alert("Welcome, seeker of Vinland! May your path be peaceful.");
+    });
+    
+    function checkWarrior() {
+        const enemies = document.getElementById('enemies').value;
+        const sword = document.getElementById('sword').value;
+        let result = document.getElementById('warrior-result');
+        let message = "";
+    
+        if (enemies === 'no' && sword === 'none') {
+            message = "You speak the truth! **I have no enemies** and **I don't need a sword.** You are a True Warrior!";
+            result.style.color = '#006400';
+        } else {
+            message = "Your path is still stained by the North Sea. **Seek peace.**";
+            result.style.color = '#8b0000';
+        }
+    
+        result.innerHTML = message;
+    }
+</script>
+</body>
+</html>
